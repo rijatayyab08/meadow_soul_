@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://meadowsoul.netlify.app/sitemap.xml
